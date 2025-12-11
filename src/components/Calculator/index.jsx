@@ -20,9 +20,9 @@ function Calculator() {
 
   return (
     <Container maxWidth="sm">
-      <Typography variant="h4" gutterBottom>
-        Калькулятор
-      </Typography>
+    <Typography variant="h4" gutterBottom>
+      Simple Calculator
+    </Typography>
 
       <TextField
         label="Число 1"
